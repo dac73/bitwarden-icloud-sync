@@ -1,0 +1,31 @@
+# Binaries
+/bin/
+/pwsync
+*.exe
+
+# Build artifacts
+/dist/
+
+# Exports (contains sensitive data)
+/exports/
+
+# IDE/Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Go
+go.work
+
+# Test coverage
+coverage.out
+coverage.html
+
+# Never commit real password exports!
+# testdata/ contains only fake sample data

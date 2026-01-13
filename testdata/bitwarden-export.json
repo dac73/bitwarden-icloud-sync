@@ -1,0 +1,158 @@
+{
+  "encrypted": false,
+  "folders": [
+    {
+      "id": "folder-1",
+      "name": "Work"
+    },
+    {
+      "id": "folder-2",
+      "name": "Personal"
+    }
+  ],
+  "items": [
+    {
+      "passwordHistory": [],
+      "revisionDate": "2024-01-15T10:30:00.000Z",
+      "creationDate": "2023-06-01T08:00:00.000Z",
+      "id": "item-001",
+      "organizationId": null,
+      "folderId": "folder-1",
+      "type": 1,
+      "reprompt": 0,
+      "name": "github.com",
+      "notes": "Main development account",
+      "favorite": true,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://github.com/login"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "devuser@example.com",
+        "password": "SuperSecret123!",
+        "totp": "otpauth://totp/GitHub:devuser@example.com?secret=JBSWY3DPEHPK3PXP&issuer=GitHub&digits=6&period=30"
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2024-02-20T14:45:00.000Z",
+      "creationDate": "2023-08-15T09:00:00.000Z",
+      "id": "item-002",
+      "organizationId": null,
+      "folderId": "folder-2",
+      "type": 1,
+      "reprompt": 0,
+      "name": "netflix.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.netflix.com/login"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "john.doe@example.com",
+        "password": "NetflixPass456!",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2024-03-01T09:00:00.000Z",
+      "creationDate": "2024-01-10T11:00:00.000Z",
+      "id": "item-003",
+      "organizationId": null,
+      "folderId": null,
+      "type": 1,
+      "reprompt": 0,
+      "name": "aws.amazon.com",
+      "notes": "Production AWS account - handle with care",
+      "favorite": true,
+      "fields": [
+        {
+          "name": "Account ID",
+          "value": "123456789012",
+          "type": 0,
+          "linkedId": null
+        }
+      ],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://aws.amazon.com/console"
+          },
+          {
+            "uri": "https://signin.aws.amazon.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "admin@company.example",
+        "password": "AwsP@ssw0rd!2024",
+        "totp": "otpauth://totp/AWS:admin@company.example?secret=HXDMVJECJJWSRB3H&issuer=AWS&algorithm=SHA1&digits=6&period=30"
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2024-01-05T16:00:00.000Z",
+      "creationDate": "2023-12-01T10:00:00.000Z",
+      "id": "item-004",
+      "organizationId": null,
+      "folderId": "folder-1",
+      "type": 1,
+      "reprompt": 0,
+      "name": "slack.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://slack.com/signin"
+          },
+          {
+            "uri": "androidapp://com.slack"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "devuser@company.example",
+        "password": "SlackPassword789",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2024-02-10T12:00:00.000Z",
+      "creationDate": "2023-09-20T08:00:00.000Z",
+      "id": "item-005",
+      "organizationId": null,
+      "folderId": null,
+      "type": 1,
+      "reprompt": 0,
+      "name": "dropbox.com",
+      "notes": "Shared family account",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.dropbox.com/login"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "family@example.com",
+        "password": "DropboxShared!99",
+        "totp": "otpauth://totp/Dropbox:family@example.com?secret=GEZDGNBVGY3TQOJQ&issuer=Dropbox&digits=6&period=30"
+      },
+      "collectionIds": null
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+Title,URL,Username,Password,Notes,OTPAuth
+github.com,https://github.com/login,devuser@example.com,SuperSecret123!,Main development account,otpauth://totp/GitHub:devuser@example.com?secret=JBSWY3DPEHPK3PXP&issuer=GitHub&digits=6&period=30
+netflix.com,https://www.netflix.com/login,john.doe@example.com,DifferentNetflixPass!,,
+spotify.com,https://accounts.spotify.com/login,music.lover@example.com,SpotifyRocks2024!,,otpauth://totp/Spotify:music.lover@example.com?secret=KRMVATZTMRXGEZLU&issuer=Spotify&digits=6&period=30
+gmail.com,https://accounts.google.com,personal@gmail.example,GmailSecure!567,,otpauth://totp/Google:personal@gmail.example?secret=MFRGGZDFMY4TMZJR&issuer=Google&digits=6&period=30
+twitter.com,https://twitter.com/login,twitteruser@example.com,Tweet123!Pass,Social media account,
